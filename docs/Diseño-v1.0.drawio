@@ -1,0 +1,130 @@
+<mxfile host="Electron" compressed="false" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15" pages="2">
+  <diagram name="Casos de uso" id="e2-1">
+    <mxGraphModel dx="1737" dy="1043" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="820" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tag" value="AHORCADO ·    E2    ·    v1.0" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;align=left;fontSize=14;fontStyle=1;fontColor=#08766C;" parent="1" vertex="1">
+          <mxGeometry x="44" y="22" width="650" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Casos de uso" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;fontSize=31;fontStyle=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="43" y="47" width="670" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="num" value="01   /   02" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;align=right;fontColor=#08766C;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="990" y="43" width="122" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="El jugador inicia una partida y propone una letra en cada turno. Las notas describen las respuestas del sistema." style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;align=left;fontSize=16;fontColor=#476479;" parent="1" vertex="1">
+          <mxGeometry x="45" y="93" width="1050" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="Alejandro Martín Correa     ·     CMEPPS     /     Primer incremento" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;fontSize=14;align=left;fontColor=#476479;" parent="1" vertex="1">
+          <mxGeometry x="45" y="780" width="1060" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="Ahorcado   /   Partida contra el sistema" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#668198;strokeWidth=1.6;fillColor=#FFFFFF;fontStyle=1;verticalAlign=top;align=left;spacingTop=14;spacingLeft=17;" parent="1" vertex="1">
+          <mxGeometry x="181" y="135" width="935" height="617" as="geometry" />
+        </mxCell>
+        <mxCell id="player" value="Jugador" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;strokeColor=#16324A;fillColor=#E0F2EF;strokeWidth=2;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="62" y="384" width="58" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="Iniciar partida" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;shape=ellipse;perimeter=ellipsePerimeter;strokeColor=#16324A;fillColor=#16324A;fontColor=#FFFFFF;strokeWidth=1.7;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="247" y="248" width="260" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="letter" value="Introducir letra" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;shape=ellipse;perimeter=ellipsePerimeter;strokeColor=#16324A;fillColor=#16324A;fontColor=#FFFFFF;strokeWidth=1.7;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="247" y="518" width="260" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-start" value="" style="html=1;fontFamily=Helvetica;fontSize=15;fontColor=#16324A;labelBackgroundColor=#FFFFFF;strokeColor=#44647B;strokeWidth=1.6;endArrow=none;startArrow=none;entryX=0;entryY=0.5;exitX=1;exitY=0.5;" parent="1" source="player" target="start" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-letter" value="" style="html=1;fontFamily=Helvetica;fontSize=15;fontColor=#16324A;labelBackgroundColor=#FFFFFF;strokeColor=#44647B;strokeWidth=1.6;endArrow=none;startArrow=none;entryX=0;entryY=0.5;exitX=1;exitY=0.5;" parent="1" source="player" target="letter" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="initialNote" value="&lt;b&gt;Inicio de la partida · #2&lt;/b&gt;&lt;br&gt;&lt;br&gt;El sistema elige una palabra del conjunto y muestra un guion por cada letra." style="shape=note;size=15;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=#72B3A7;fillColor=#E7F6F2;spacing=14;align=left;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="617" y="217" width="450" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="noteLink" style="endArrow=none;dashed=1;strokeColor=#72B3A7;strokeWidth=1.5;" parent="1" source="start" target="initialNote" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="turnNote" value="&lt;b&gt;Respuesta a cada intento · #3, #4 y #5&lt;/b&gt;&lt;br&gt;&lt;br&gt;Si la letra aparece en la palabra, el sistema revela todas sus posiciones y conserva los aciertos anteriores. Si no aparece, suma un fallo.&lt;br&gt;&lt;br&gt;Tras cada intento muestra la palabra, el número de fallos y el dibujo.&lt;br&gt;&lt;br&gt;La partida termina con victoria al completar la palabra o con derrota al sexto fallo." style="shape=note;size=15;html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=#72B3A7;fillColor=#E7F6F2;spacing=14;align=left;spacingLeft=10;spacingRight=10;" parent="1" vertex="1">
+          <mxGeometry x="617" y="435" width="450" height="262" as="geometry" />
+        </mxCell>
+        <mxCell id="turnLink" style="endArrow=none;dashed=1;strokeColor=#72B3A7;strokeWidth=1.5;" parent="1" source="letter" target="turnNote" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Diagrama de clases" id="e2-2">
+    <mxGraphModel dx="2084" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="820" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tag" value="AHORCADO&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(8, 118, 108), rgb(83, 177, 169));&quot;&gt;&amp;nbsp;·    E2    ·    v1.0&lt;/span&gt;" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;align=left;fontSize=14;fontStyle=1;fontColor=#08766C;" parent="1" vertex="1">
+          <mxGeometry x="44" y="22" width="650" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Diagrama de clases" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;fontSize=31;fontStyle=1;align=left;" parent="1" vertex="1">
+          <mxGeometry x="43" y="47" width="670" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="num" value="02   /   02" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;align=right;fontColor=#08766C;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="990" y="45" width="122" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="JuegoConsola gestiona los turnos. Ahorcado aplica las reglas de la partida y DibujoAhorcado representa los fallos." style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;align=left;fontSize=16;fontColor=#476479;" parent="1" vertex="1">
+          <mxGeometry x="45" y="93" width="1050" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="Alejandro Martín Correa     ·     CMEPPS     /     Primer incremento" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;fontSize=14;align=left;fontColor=#476479;" parent="1" vertex="1">
+          <mxGeometry x="45" y="780" width="930" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="llwER_kYwWd9xp-46yUN-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" parent="1" source="JuegoConsola" target="DibujoAhorcadohead" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="llwER_kYwWd9xp-46yUN-3" value="pide el dibujo" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="llwER_kYwWd9xp-46yUN-2" vertex="1" connectable="0">
+          <mxGeometry x="-0.3429" y="-1" relative="1" as="geometry">
+            <mxPoint x="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JuegoConsola" value="" style="group;container=1;connectable=1;" parent="1" vertex="1">
+          <mxGeometry x="58" y="190" width="434" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="JuegoConsolahead" value="JuegoConsola" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#16324A;strokeWidth=1.5;fillColor=#16324A;fontColor=#FFFFFF;fontSize=20;fontStyle=1;" parent="JuegoConsola" vertex="1">
+          <mxGeometry width="434" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="JuegoConsola0" value="&lt;div style=&quot;line-height:24px&quot;&gt;&lt;u&gt;- PALABRAS : String[]&lt;/u&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#16324A;strokeWidth=1.5;align=left;spacingLeft=12;fontSize=16;fillColor=#F1F6FA;" parent="JuegoConsola" vertex="1">
+          <mxGeometry y="42" width="434" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="JuegoConsola1" value="&lt;div style=&quot;line-height:24px&quot;&gt;+ run(args : String...) : void&lt;br&gt;− leerLetra(entrada : Scanner) : char&lt;br&gt;− mostrarProgreso(juego : Ahorcado) : void&lt;br&gt;− mostrarFallos(fallos : int) : void&lt;br&gt;− mostrarResultado(juego : Ahorcado) : void&lt;/div&gt;" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#16324A;strokeWidth=1.5;align=left;spacingLeft=12;fontSize=16;fillColor=#FFFFFF;" parent="JuegoConsola" vertex="1">
+          <mxGeometry y="78" width="434" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="Ahorcado" value="" style="group;container=1;connectable=1;" parent="1" vertex="1">
+          <mxGeometry x="591" y="190" width="363" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Ahorcadohead" value="Ahorcado" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#225886;strokeWidth=1.5;fillColor=#225886;fontColor=#FFFFFF;fontSize=20;fontStyle=1;" parent="Ahorcado" vertex="1">
+          <mxGeometry width="363" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="Ahorcado0" value="&lt;div style=&quot;line-height:24px&quot;&gt;&lt;u&gt;- MAX_FALLOS : int = 6&lt;/u&gt;&lt;br&gt;- palabraSecreta : String&lt;br&gt;- progreso : char[]&lt;br&gt;- fallos : int&lt;/div&gt;" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#225886;strokeWidth=1.5;align=left;spacingLeft=12;fontSize=16;fillColor=#F1F6FA;" parent="Ahorcado" vertex="1">
+          <mxGeometry y="42" width="363" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="Ahorcado1" value="&lt;div style=&quot;line-height:24px&quot;&gt;+ Ahorcado(palabras : String[])&lt;br&gt;- elegirPalabra(palabras : String[]) : String&lt;br&gt;+ probarLetra(letra : char) : void&lt;br&gt;+ getProgreso() : String&lt;br&gt;+ getFallos() : int&lt;br&gt;+ haGanado() : boolean&lt;br&gt;+ haTerminado() : boolean&lt;/div&gt;" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#225886;strokeWidth=1.5;align=left;spacingLeft=12;fontSize=16;fillColor=#FFFFFF;" parent="Ahorcado" vertex="1">
+          <mxGeometry y="150" width="363" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="DibujoAhorcado" value="" style="group;container=1;connectable=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="445" width="470" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="DibujoAhorcadohead" value="DibujoAhorcado" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#08766C;strokeWidth=1.5;fillColor=#08766C;fontColor=#FFFFFF;fontSize=20;fontStyle=1;" parent="DibujoAhorcado" vertex="1">
+          <mxGeometry width="470" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="DibujoAhorcado0" value="&lt;div style=&quot;line-height:24px&quot;&gt;&lt;u&gt;- ETAPAS : String[]&lt;/u&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#08766C;strokeWidth=1.5;align=left;spacingLeft=12;fontSize=16;fillColor=#F1F6FA;" parent="DibujoAhorcado" vertex="1">
+          <mxGeometry y="42" width="470" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="DibujoAhorcado1" value="&lt;div style=&quot;line-height:24px&quot;&gt;&lt;u&gt;+ representar(fallos : int) : String&lt;/u&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=17;fontColor=#16324A;strokeColor=none;fillColor=none;strokeColor=#08766C;strokeWidth=1.5;align=left;spacingLeft=12;fontSize=16;fillColor=#FFFFFF;" parent="DibujoAhorcado" vertex="1">
+          <mxGeometry y="78" width="470" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="llwER_kYwWd9xp-46yUN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;endArrow=open;endFill=0;" parent="1" source="JuegoConsola1" target="Ahorcado" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="llwER_kYwWd9xp-46yUN-5" value="crea&amp;nbsp;&lt;div&gt;y consulta&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="llwER_kYwWd9xp-46yUN-4" vertex="1" connectable="0">
+          <mxGeometry x="-0.2783" y="1" relative="1" as="geometry">
+            <mxPoint x="2" y="-36" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
