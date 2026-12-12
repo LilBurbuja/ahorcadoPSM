@@ -1,0 +1,29 @@
+package ahorcado;
+
+import java.util.Arrays;
+import java.util.Random;
+
+public class Ahorcado {
+
+    private static final int MAX_FALLOS = 6;
+    private String palabraSecreta;
+    private char[] progreso;
+    private int fallos;
+
+    public Ahorcado(String[] palabras) {
+        palabraSecreta = elegirPalabra(palabras);
+        progreso = new char[palabraSecreta.length()];
+        Arrays.fill(progreso, '_');
+        fallos = 0;
+    }
+
+    private String elegirPalabra(String[] palabras) {
+        Random random = new Random();
+        int posicion = random.nextInt(palabras.length);
+        return palabras[posicion];
+    }
+
+    public String getProgreso() {
+        return new String(progreso);
+    }
+}
