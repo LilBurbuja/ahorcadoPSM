@@ -17,9 +17,10 @@ public class JuegoConsola {
         System.out.println("JUEGO DEL AHORCADO");
         mostrarProgreso(juego);
 
-        while (juego.getProgreso().contains("_")) {
+        while (!juego.haTerminado()) {
             char letra = leerLetra(entrada);
             juego.probarLetra(letra);
+            mostrarFallos(juego.getFallos());
             mostrarProgreso(juego);
         }
 
@@ -49,5 +50,10 @@ public class JuegoConsola {
         }
 
         return Character.toUpperCase(texto.charAt(0));
+    }
+    
+    private void mostrarFallos(int fallos) {
+        System.out.println("Fallos: " + fallos);
+        System.out.println(DibujoAhorcado.representar(fallos));
     }
 }

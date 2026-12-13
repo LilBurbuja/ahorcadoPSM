@@ -28,10 +28,23 @@ public class Ahorcado {
     }
     
     public void probarLetra(char letra) {
+    	boolean acierto = false;
         for (int i = 0; i < palabraSecreta.length(); i++) {
             if (palabraSecreta.charAt(i) == letra) {
                 progreso[i] = letra;
+                acierto = true;
             }
         }
+        if(!acierto && fallos < MAX_FALLOS) {
+        	fallos++;
+        }
+    }
+    
+    public int getFallos() {
+        return fallos;
+    }
+    
+    public boolean haTerminado() {
+        return fallos >= MAX_FALLOS || !getProgreso().contains("_");
     }
 }
