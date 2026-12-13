@@ -23,7 +23,8 @@ public class JuegoConsola {
             mostrarFallos(juego.getFallos());
             mostrarProgreso(juego);
         }
-
+        
+        mostrarResultado(juego);
         entrada.close();
     }
 
@@ -55,5 +56,13 @@ public class JuegoConsola {
     private void mostrarFallos(int fallos) {
         System.out.println("Fallos: " + fallos);
         System.out.println(DibujoAhorcado.representar(fallos));
+    }
+    
+    private void mostrarResultado(Ahorcado juego) {
+        if (juego.haGanado()) {
+            System.out.println("¡Enhorabuena! Has ganado la partida.");
+        } else {
+            System.out.println("Has perdido la partida. Has agotado los intentos.");
+        }
     }
 }

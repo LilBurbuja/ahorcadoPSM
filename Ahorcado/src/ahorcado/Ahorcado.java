@@ -45,6 +45,10 @@ public class Ahorcado {
     }
     
     public boolean haTerminado() {
-        return fallos >= MAX_FALLOS || !getProgreso().contains("_");
+        return fallos >= MAX_FALLOS || haGanado();
+    }
+    
+    public boolean haGanado() {
+        return !getProgreso().contains("_");
     }
 }
