@@ -71,4 +71,42 @@ public class AhorcadoTest {
             }
         }
     }
+    
+    @Test
+    public void testVictoria() {
+
+        String[] palabras = {"JAVA"};
+        Ahorcado juego = new Ahorcado(palabras);
+        juego.probarLetra('J');
+        juego.probarLetra('A');
+        assertFalse(juego.haGanado());
+        assertFalse(juego.haTerminado());
+
+        juego.probarLetra('V');
+        assertTrue(juego.haGanado());
+        assertTrue(juego.haTerminado());
+
+        assertEquals("JAVA", juego.getProgreso());
+        assertEquals(0, juego.getFallos());
+    }
+    
+    @Test
+    public void testDerrota() {
+        String[] palabras = {"JAVA"};
+        Ahorcado juego = new Ahorcado(palabras);
+        juego.probarLetra('B');
+        juego.probarLetra('C');
+        juego.probarLetra('D');
+        juego.probarLetra('E');
+        juego.probarLetra('F');
+        assertFalse(juego.haTerminado());
+        assertEquals(5, juego.getFallos());
+
+        juego.probarLetra('G');
+        assertTrue(juego.haTerminado());
+        assertFalse(juego.haGanado());
+
+        assertEquals(6, juego.getFallos());
+        assertEquals("____", juego.getProgreso());
+    }
 }
