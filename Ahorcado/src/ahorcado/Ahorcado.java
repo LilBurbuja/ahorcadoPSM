@@ -26,4 +26,12 @@ public class Ahorcado {
     public String getProgreso() {
         return new String(progreso);
     }
+    
+    public void probarLetra(char letra) {
+        for (int i = 0; i < palabraSecreta.length(); i++) {
+            if (palabraSecreta.charAt(i) == letra) {
+                progreso[i] = letra;
+            }
+        }
+    }
 }
