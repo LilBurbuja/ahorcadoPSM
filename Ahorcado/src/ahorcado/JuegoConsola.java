@@ -89,7 +89,9 @@ public class JuegoConsola {
     private void jugarCompeticion(Scanner entrada) {
 
         Competicion competicion = new Competicion();
-        for (int i = 1; i <= 2; i++) {
+        int partida = 1;
+
+        while (!competicion.haTerminado()) {
             int jugador = competicion.getJugadorQueEligePalabra();
             int adversario;
             if(jugador == 1) {
@@ -99,15 +101,24 @@ public class JuegoConsola {
             	adversario = 1;
             }
 
-            System.out.println("PARTIDA " + i);
+            System.out.println("PARTIDA " + partida);
             System.out.println("Jugador " + jugador + ", introduce la palabra secreta:");
             String palabra = leerPalabraSecreta(entrada);
             Ahorcado juego = new Ahorcado(palabra);
             System.out.println("Turno del jugador " + adversario);
 
             jugarPartida(entrada, juego);
-            competicion.alternarJugadores();
+            competicion.registrarResultado(juego.haGanado());
+
+            mostrarMarcador(competicion);
+
+            if (!competicion.haTerminado()) {
+                competicion.alternarJugadores();
+                partida++;
+            }
         }
+
+        mostrarGanador(competicion);
     }
     
     private String leerPalabraSecreta(Scanner entrada) {
@@ -126,5 +137,27 @@ public class JuegoConsola {
         }
 
         return palabra.toUpperCase();
+    }
+    
+    //Método auxiliar de progreso de la competición. No está en diagr. de clases
+    private void mostrarMarcador(Competicion competicion) {
+
+        System.out.println("----- MARCADOR -----");
+        System.out.println("Jugador 1: " + competicion.getVictorias(1));
+        System.out.println("Jugador 2: " + competicion.getVictorias(2));
+        System.out.println("--------------------");
+    }
+    
+  //Método auxiliar de progreso de la competición. No está en diagr. de clases
+    private void mostrarGanador(Competicion competicion) {
+        int ganador;
+        if (competicion.getVictorias(1) == 3) {
+            ganador = 1;
+        } else {
+            ganador = 2;
+        }
+
+        System.out.println("FIN DE LA COMPETICIÓN");
+        System.out.println("¡El jugador " + ganador + " ha ganado la competición!");
     }
 }
