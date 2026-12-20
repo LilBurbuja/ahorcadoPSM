@@ -109,4 +109,33 @@ public class AhorcadoTest {
         assertEquals(6, juego.getFallos());
         assertEquals("____", juego.getProgreso());
     }
+    
+    @Test
+    public void testLetraFallidaRepetida() {
+        Ahorcado juego = new Ahorcado("CASA");
+        juego.probarLetra('B');
+        juego.probarLetra('B');
+        assertEquals(1, juego.getFallos());
+        assertEquals("____", juego.getProgreso());
+    }
+    
+    @Test
+    public void testLetraAcertadaRepetida() {
+        Ahorcado juego = new Ahorcado("CASA");
+        juego.probarLetra('A');
+        juego.probarLetra('A');
+        assertEquals(0, juego.getFallos());
+        assertEquals("_A_A", juego.getProgreso());
+    }
+    
+    @Test
+    public void testReinicioLetrasUsadas() {
+        Ahorcado partida1 = new Ahorcado("CASA");
+        partida1.probarLetra('B');
+        assertEquals(1, partida1.getFallos());
+        Ahorcado partida2 = new Ahorcado("BARCO");
+        partida2.probarLetra('B');
+        assertEquals("B____", partida2.getProgreso());
+        assertEquals(0, partida2.getFallos());
+    }
 }

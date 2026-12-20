@@ -2,6 +2,7 @@ package ahorcado;
 
 import java.util.Arrays;
 import java.util.Random;
+import java.util.ArrayList;
 
 public class Ahorcado {
 
@@ -9,6 +10,7 @@ public class Ahorcado {
     private String palabraSecreta;
     private char[] progreso;
     private int fallos;
+    private ArrayList<Character> letrasUsadas = new ArrayList<>();
 
     //Partida contra el sistema
     public Ahorcado(String[] palabras) {
@@ -37,6 +39,12 @@ public class Ahorcado {
     }
     
     public void probarLetra(char letra) {
+    	letra = Character.toUpperCase(letra);
+        if (letrasUsadas.contains(letra)) {
+            return;
+        }
+
+        letrasUsadas.add(letra);
     	boolean acierto = false;
         for (int i = 0; i < palabraSecreta.length(); i++) {
             if (palabraSecreta.charAt(i) == letra) {
