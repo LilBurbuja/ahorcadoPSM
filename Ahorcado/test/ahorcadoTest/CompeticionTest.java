@@ -2,6 +2,7 @@ package ahorcadoTest;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
 
@@ -48,5 +49,43 @@ public class CompeticionTest {
         assertEquals(0, partida2.getFallos());
         assertEquals("____", partida2.getProgreso());
         assertFalse(partida2.haTerminado());
+    }
+    
+    @Test
+    public void testMarcadorInicial() {
+        Competicion competicion = new Competicion();
+        assertEquals(0, competicion.getVictorias(1));
+        assertEquals(0, competicion.getVictorias(2));
+        assertFalse(competicion.haTerminado());
+    }
+    
+    @Test
+    public void testVictoriaAdivinador() {
+        Competicion competicion = new Competicion();
+        competicion.registrarResultado(true);
+        assertEquals(0, competicion.getVictorias(1));
+        assertEquals(1, competicion.getVictorias(2));
+    }
+    
+    @Test
+    public void testVictoriaJugadorQueEligePalabra() {
+        Competicion competicion = new Competicion();
+        competicion.registrarResultado(false);
+        assertEquals(1, competicion.getVictorias(1));
+        assertEquals(0, competicion.getVictorias(2));
+    }
+    
+    @Test
+    public void testVictoriaTresACero() {
+        Competicion competicion = new Competicion();
+        competicion.registrarResultado(false);
+        competicion.alternarJugadores();
+        competicion.registrarResultado(true);
+        competicion.alternarJugadores();
+        assertFalse(competicion.haTerminado());
+        competicion.registrarResultado(false);
+        assertEquals(3, competicion.getVictorias(1));
+        assertEquals(0, competicion.getVictorias(2));
+        assertTrue(competicion.haTerminado());
     }
 }
