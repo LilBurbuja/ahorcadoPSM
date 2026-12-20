@@ -10,8 +10,17 @@ public class Ahorcado {
     private char[] progreso;
     private int fallos;
 
+    //Partida contra el sistema
     public Ahorcado(String[] palabras) {
         palabraSecreta = elegirPalabra(palabras);
+        progreso = new char[palabraSecreta.length()];
+        Arrays.fill(progreso, '_');
+        fallos = 0;
+    }
+    
+    //Partida entre dos jugadores
+    public Ahorcado(String palabra) {
+        palabraSecreta = palabra.toUpperCase();
         progreso = new char[palabraSecreta.length()];
         Arrays.fill(progreso, '_');
         fallos = 0;
